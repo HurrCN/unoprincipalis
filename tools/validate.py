@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-NAME = "first-principles-studio"
+NAME = "unoprincipalis"
 PLUGIN = ROOT / "plugins" / NAME
 SKILL = PLUGIN / "skills" / NAME
 SPEC_FIELDS = {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}

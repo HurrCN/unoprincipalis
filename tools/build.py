@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build dist/first-principles-studio.zip, the file people upload to claude.ai.
+"""Build dist/unoprincipalis.zip, the file people upload to claude.ai.
 
 The same input always gives the same bytes.
 """
@@ -7,7 +7,7 @@ import pathlib
 import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-NAME = "first-principles-studio"
+NAME = "unoprincipalis"
 SKILL = ROOT / "plugins" / NAME / "skills" / NAME
 
 

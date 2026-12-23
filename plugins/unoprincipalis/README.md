@@ -1,4 +1,4 @@
-# First Principles Studio
+# Uno Principalis
 
 A thinking framework for any subject. It has your AI reason from fundamentals to cause and effect to the whole system, then turn that into a clear explanation, document or editable PowerPoint deck.
 
@@ -9,5 +9,5 @@ Building a deck needs a host that can create PowerPoint files. The optional stru
 ## Install
 
 ```
-/plugin install first-principles-studio --marketplace HurrCN/unoprincipalis
+/plugin install unoprincipalis --marketplace HurrCN/unoprincipalis
 ```

@@ -7,7 +7,7 @@ import unittest
 import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "plugins/first-principles-studio/skills/first-principles-studio/scripts"))
+sys.path.insert(0, str(ROOT / "plugins/unoprincipalis/skills/unoprincipalis/scripts"))
 import check_deck  # noqa: E402
 
 NS = ('xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" '

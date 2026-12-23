@@ -1,11 +1,11 @@
 ---
-name: first-principles-studio
-description: A thinking framework for any subject. Reasons from fundamentals to cause and effect to the whole system, then turns that into a clear explanation or finished deliverable. Use this skill for any presentation, PowerPoint, slide or deck request, on any topic. Also use it when someone asks how or why something works or keeps happening, wants a first-principles or systems-thinking answer, or needs an analysis, proposal, plan, report, training material or design that must be well reasoned and easy to follow, in business, software, science, engineering, education, operations or everyday topics. It also reviews and revises existing decks. Use its lean mode when the user asks to save tokens, keep usage low or work efficiently on a complex task.
+name: unoprincipalis
+description: Uno Principalis, a thinking framework for any subject. Reasons from fundamentals to cause and effect to the whole system, then turns that into a clear explanation or finished deliverable. Use this skill when the user names Uno Principalis, and for any presentation, PowerPoint, slide or deck request, on any topic. Also use it when someone asks how or why something works or keeps happening, wants a first-principles or systems-thinking answer, or needs an analysis, proposal, plan, report, training material or design that must be well reasoned and easy to follow, in business, software, science, engineering, education, operations or everyday topics. It also reviews and revises existing decks. Use its lean mode when the user asks to save tokens, keep usage low or work efficiently on a complex task.
 license: MIT
 metadata:
   version: "1.0.0"
 ---
-# First Principles Studio
+# Uno Principalis
 
 Work out what is true and why, show it so that it can be seen, build it once, and check it honestly. The framework is the same for a pump, a pricing model, a software outage or a school timetable. Only the fundamentals and the evidence change.
 

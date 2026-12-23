@@ -1,4 +1,4 @@
-# First Principles Studio
+# Uno Principalis
 
 A thinking framework for your AI. Install it, and Claude is directed to work through your subject the same way every time: start from what must be true, trace cause and effect, see the whole system, then build something people can follow.
 
@@ -42,25 +42,25 @@ Claude picks the mode and loads only the guidance that mode needs. Extra rules f
 In a session, with Claude Code 2.1.275 or later:
 
 ```
-/plugin install first-principles-studio --marketplace HurrCN/unoprincipalis
+/plugin install unoprincipalis --marketplace HurrCN/unoprincipalis
 ```
 
 Or from a terminal:
 
 ```
 claude plugin marketplace add HurrCN/unoprincipalis
-claude plugin install first-principles-studio@first-principles-studio
+claude plugin install unoprincipalis@unoprincipalis
 ```
 
-Claude uses the skill when a request fits. To call it yourself, type `/first-principles-studio:first-principles-studio`.
+Claude uses the skill when a request fits. To call it yourself, type `/unoprincipalis:unoprincipalis`.
 
 ### Claude app
 
-Download this repository, run `python tools/build.py` in its folder, then upload `dist/first-principles-studio.zip` where you manage your skills.
+Download this repository, run `python tools/build.py` in its folder, then upload `dist/unoprincipalis.zip` where you manage your skills.
 
 ### Manual
 
-Copy `plugins/first-principles-studio/skills/first-principles-studio` into `~/.claude/skills/`, or into `.claude/skills/` in a project.
+Copy `plugins/unoprincipalis/skills/unoprincipalis` into `~/.claude/skills/`, or into `.claude/skills/` in a project.
 
 This skill replaces `engineering-first-principles`, which this repository held before. If you installed that one, remove it so that the two do not compete for the same requests.
 
@@ -71,7 +71,7 @@ Building a deck needs a host that can create PowerPoint files, such as Claude wi
 ## The deck check
 
 ```
-python plugins/first-principles-studio/skills/first-principles-studio/scripts/check_deck.py deck.pptx
+python plugins/unoprincipalis/skills/unoprincipalis/scripts/check_deck.py deck.pptx
 ```
 
 It reports off-slide objects, small text, empty placeholders, stretched images, rasterized slides, missing titles, macros, embedded objects and external links, and quotes speaker notes and file properties. It works offline and never changes the file. It does not judge reasoning or appearance, and it does not prove that a file is safe. Add `--json` for machine-readable output.
@@ -80,9 +80,9 @@ It reports off-slide objects, small text, empty placeholders, stretched images, 
 
 ```
 .claude-plugin/marketplace.json      makes this repository installable
-plugins/first-principles-studio/
+plugins/unoprincipalis/
   .claude-plugin/plugin.json
-  skills/first-principles-studio/
+  skills/unoprincipalis/
     SKILL.md                         modes, shared rules, workflow
     references/                      loaded only when a mode needs them
     scripts/check_deck.py
