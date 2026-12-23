@@ -1,0 +1,23 @@
+{
+  "name": "first-principles-studio",
+  "displayName": "First Principles Studio",
+  "version": "1.0.0",
+  "description": "A thinking framework for any subject: reason from fundamentals, trace cause and effect, then build clear explanations, documents and editable PowerPoint decks.",
+  "author": {
+    "name": "HurrCN",
+    "url": "https://github.com/HurrCN"
+  },
+  "license": "MIT",
+  "keywords": [
+    "first-principles",
+    "systems-thinking",
+    "reasoning",
+    "presentation",
+    "powerpoint",
+    "pptx",
+    "writing",
+    "analysis"
+  ],
+  "homepage": "https://github.com/HurrCN/unoprincipalis",
+  "repository": "https://github.com/HurrCN/unoprincipalis"
+}

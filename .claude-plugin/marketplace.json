@@ -1,0 +1,14 @@
+{
+  "name": "first-principles-studio",
+  "description": "First Principles Studio: one skill for thinking a subject through and presenting it clearly.",
+  "owner": {
+    "name": "HurrCN"
+  },
+  "plugins": [
+    {
+      "name": "first-principles-studio",
+      "source": "./plugins/first-principles-studio",
+      "description": "A thinking framework for any subject: reason from fundamentals, trace cause and effect, then build clear explanations, documents and editable PowerPoint decks."
+    }
+  ]
+}
